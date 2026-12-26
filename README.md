@@ -5,8 +5,24 @@
 An interactive atlas of 48 job advertisements from Budapest and New York whose responsibilities show
 the job producing data visualizations, joined by the 25 visualization skills they document (181 links).
 
-**Publication state (30 November 2026):** every record was validated under the strict inclusion rule.
-- The research archive, validation table, decision sheet and publication dataset are in `research/` (start with `research/README.md`).
+## How it was made
+
+**Research and data.** Liza Panna Sas defined the research question, chose the two cities, set the inclusion criteria, found the
+job advertisements, and organized and analyzed the data in Excel. Claude Code, Anthropic's AI coding assistant, validated the
+data, helped structure the dataset and suggested initial classifications. The researcher reviewed the suggestions and made the
+final decisions for all 48 postings.
+
+**How the texts were saved.** The descriptions of 34 New York postings were saved with a script on 25 November 2026: 26 from the
+City of New York's public jobs feed and 8 from The New York Times job board. The other 14 postings are recorded as excerpts.
+The source of every posting is in `site/data/postings.csv`.
+
+**Design and development.** The concept and visual direction are the researcher's, with layouts tested in Figma. Claude Code
+wrote the code from the researcher's instructions and helped publish the site.
+
+## Publication state
+
+**30 November 2026:** every record was validated under the strict inclusion rule.
+- The research archive, validation table, decision sheet and publication dataset are in `research/`, which is kept private and is not in this repository.
 - The public site shows only the published records.
 - `build/publish.py` builds `site/data/` from the validated dataset.
 
@@ -31,8 +47,8 @@ If your browser blocks local files: `cd site && python3 -m http.server 8000`, th
   - the poster notes, legend, key, status line and CSVs follow.
 - Positions are recomputed with the same method. Median shift is 13 units out of 1,920, and the
   silhouette is unchanged.
-- No classification is a human decision. Every record says so, and the key lists the decisions
-  awaiting a person.
+- At this stage no classification had been recorded as a human decision. The researcher has since reviewed
+  every published posting (see "How it was made").
 
 **Readability**
 - Reading text is never below 12 px (11 px for small capitals) on screen, at any zoom.

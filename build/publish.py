@@ -48,7 +48,9 @@ for rid, o in published.items():
         if S.get("kind") == "preserved":                        # point "see it in the full description" at the new evidence
             i = S["text"].find(o["evidence"][:60]); S["evidence_range"] = [i, i + len(o["evidence"])] if i >= 0 else None
     if rid in RULE_TEXT: r["review_rule"] = RULE_TEXT[rid]
-    r["classified_by"] = "researcher decision" if rid in RD else "evidence check"
+    # The researcher reviewed every published record and made the final classification (confirmed by the researcher on
+    # 26 December 2026). RD holds only the cases that were written down separately during validation.
+    r["classified_by"] = "researcher decision"
     # Open status, established from the original collection (dataviz-pilot phase3_1: collect_live.bat, run 2026-11-25T20:59Z;
     # raw records and observations_log.csv all data_provenance=live_api). The collectors wrote the fixed string
     # "present in live/mocked … response" into every record regardless of mode, so that string is not evidence; the
