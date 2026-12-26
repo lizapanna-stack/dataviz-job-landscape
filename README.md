@@ -7,17 +7,16 @@ the job producing data visualizations, joined by the 25 visualization skills the
 
 ## How it was made
 
-**Research and data.** Liza Panna Sas defined the research question, chose the two cities, set the inclusion criteria, found the
-job advertisements, and organized and analyzed the data in Excel. Claude Code, Anthropic's AI coding assistant, validated the
-data, helped structure the dataset and suggested initial classifications. The researcher reviewed the suggestions and made the
-final decisions for all 48 postings.
+**Research and data.** I defined the research question, chose the two cities, set the inclusion criteria, found the job
+advertisements, and organized and analyzed the data in Excel. Claude Code, Anthropic's AI coding assistant, validated the data,
+helped structure the dataset and suggested initial classifications. I reviewed its suggestions and made the final decisions.
 
 **How the texts were saved.** The descriptions of 34 New York postings were saved with a script on 25 November 2026: 26 from the
 City of New York's public jobs feed and 8 from The New York Times job board. The other 14 postings are recorded as excerpts.
 The source of every posting is in `site/data/postings.csv`.
 
-**Design and development.** The concept and visual direction are the researcher's, with layouts tested in Figma. Claude Code
-wrote the code from the researcher's instructions and helped publish the site.
+**Design and development.** I developed the concept and visual direction and tested layouts in Figma. Claude Code wrote the code
+from my instructions and helped publish the site.
 
 ## Publication state
 
@@ -47,7 +46,7 @@ If your browser blocks local files: `cd site && python3 -m http.server 8000`, th
   - the poster notes, legend, key, status line and CSVs follow.
 - Positions are recomputed with the same method. Median shift is 13 units out of 1,920, and the
   silhouette is unchanged.
-- At this stage no classification had been recorded as a human decision. The researcher has since reviewed
+- At this stage no classification had been recorded as a human decision. I have since reviewed
   every published posting (see "How it was made").
 
 **Readability**

@@ -1,6 +1,6 @@
 # Research QA v3 — classification audit
 
-> **Note, 26 December 2026:** this is a working document from an earlier stage (v3), kept for the record. The researcher has
+> **Note, 26 December 2026:** this is a working document from an earlier stage (v3), kept for the record. I have
 > since reviewed every published posting and made the final classifications.
 
 **Status at v3: model-assisted review. Nothing here is a human decision.** The source package records no
